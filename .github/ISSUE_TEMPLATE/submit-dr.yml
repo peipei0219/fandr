@@ -1,0 +1,27 @@
+name: DRを投稿する
+description: ファンDRを投稿します。サイトの投稿ページで書いてから送ると、内容が自動で入ります。
+title: '[DR] '
+labels: ['dr-submission']
+body:
+  - type: markdown
+    attributes:
+      value: |
+        [投稿ページ](https://peipei0219.github.io/fandr/submit/) のエディタで書くと、下の「DR本文」が自動で入ります。
+        送信すると形式チェックが自動で走り、結果がコメントで付きます。運営が確認して `approved` ラベルを付けると掲載されます。
+  - type: textarea
+    id: dr
+    attributes:
+      label: DR本文
+      description: エディタで作った YAML をそのまま貼り付けてください。
+      render: yaml
+    validations:
+      required: true
+  - type: checkboxes
+    id: agreement
+    attributes:
+      label: 確認
+      options:
+        - label: 自分で書いたDRです（大会で提出したDRの場合は、共同提出者の了承を得ています）。
+          required: true
+        - label: 掲載されたDRがサイトで公開されることに同意します。
+          required: true

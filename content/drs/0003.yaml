@@ -1,0 +1,46 @@
+no: 3
+date: '2026-12-02'
+title: Equitable Access to and Sustainable Use of Lunar Water Ice
+committee: Committee on the Peaceful Uses of Outer Space (COPUOS)
+agenda: International cooperation in the exploration and use of lunar resources
+language: en
+author: Selene
+sponsors:
+  - India
+  - Luxembourg
+  - United Arab Emirates
+signatories:
+  - Argentina
+  - Australia
+  - Egypt
+  - Nigeria
+  - Republic of Korea
+tags:
+  - 宇宙
+  - 環境
+note: |
+  宇宙系の会議を想定して、ガチめに書いてみました。主文4の基金のアイデアにご意見ください。
+preambular:
+  - phrase: Reaffirming
+    text: the principles contained in the *Treaty on Principles Governing the Activities of States in the Exploration and Use of Outer Space, including the Moon and Other Celestial Bodies*,
+  - phrase: Recognizing
+    text: that water ice in permanently shadowed regions of the Moon may become essential for sustaining human presence and producing propellant,
+  - phrase: Concerned
+    text: that the absence of agreed rules on resource activities could lead to conflicting claims over a limited number of accessible sites,
+  - phrase: Emphasizing
+    text: the importance of ensuring that the benefits of space activities are shared by all States, irrespective of their degree of economic or scientific development,
+operative:
+  - phrase: Calls upon
+    text: all States engaged in lunar activities to notify the Secretary-General of the location, scale and expected duration of any planned extraction of lunar water ice;
+  - phrase: Recommends
+    text: 'the establishment of safety and coordination zones around extraction sites, which shall:'
+    sub:
+      - text: be limited in size and duration to what is strictly necessary for the safety of operations;
+      - text: not restrict the free access of other States for scientific purposes;
+      - text: be reviewed every five years by the Committee;
+  - phrase: Requests
+    text: the Office for Outer Space Affairs to compile a public registry of lunar resource activities;
+  - phrase: Invites
+    text: Member States to consider the creation of a voluntary fund to support the participation of developing countries in lunar science missions;
+  - phrase: Decides
+    text: to include in the provisional agenda of its next session an item entitled "Lunar water ice and the common interest of humankind".
