@@ -2,7 +2,7 @@
   "name": "fandr",
   "private": true,
   "version": "0.2.0",
-  "description": "模擬国連の FUNDR（会議参加者へのメッセージ）を集めるフォーム",
+  "description": "名簿スプレッドシートから FUNDR の Google フォームを作る Apps Script",
   "type": "module",
   "scripts": {
     "dev": "node scripts/dev.mjs",
