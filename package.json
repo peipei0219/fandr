@@ -1,18 +1,14 @@
 {
   "name": "fandr",
   "private": true,
-  "version": "0.1.0",
-  "description": "模擬国連のファンDR（決議案）を集めて公開するサイト",
+  "version": "0.2.0",
+  "description": "模擬国連の FUNDR（会議参加者へのメッセージ）を集めるフォーム",
   "type": "module",
   "scripts": {
-    "build": "node scripts/build.mjs",
     "dev": "node scripts/dev.mjs",
     "test": "node --test test/*.test.mjs"
   },
   "engines": {
     "node": ">=20"
-  },
-  "dependencies": {
-    "js-yaml": "^5.6.1"
   }
 }

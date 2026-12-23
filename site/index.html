@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FUNDR</title>
+<meta name="description" content="模擬国連の会議で一緒だった人へのメッセージ（FUNDR）を書くフォーム">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=BIZ+UDPGothic:wght@400;700&family=Noto+Serif+JP:wght@600&display=swap">
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2314213d'/%3E%3Ctext x='16' y='22' font-family='sans-serif' font-size='14' font-weight='700' fill='white' text-anchor='middle'%3EDR%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+<main class="page">
+  <header class="form-head">
+    <h1 id="title">FUNDR</h1>
+    <p id="description" class="lead"></p>
+  </header>
+
+  <div id="status" class="status" role="status">名簿を読み込んでいます…</div>
+
+  <form id="fundr" class="fundr" hidden novalidate>
+    <div class="tools">
+      <label class="search"><span>宛先を探す</span><input type="search" id="search" placeholder="名前・国名・役職・ローマ字" autocomplete="off"></label>
+      <label class="only-written"><input type="checkbox" id="only-written"><span>書いた人だけ表示</span></label>
+    </div>
+    <div id="groups"></div>
+    <p id="no-match" class="no-match" hidden>当てはまる宛先がありません。検索語を短くしてください。</p>
+
+    <div class="sendbar">
+      <p id="written" class="written" aria-live="polite">まだ誰にも書いていません</p>
+      <button type="submit" class="button" id="send">送信</button>
+    </div>
+    <p id="send-error" class="send-error" role="alert" hidden></p>
+  </form>
+
+  <section id="done" class="done" hidden tabindex="-1" aria-labelledby="done-title">
+    <h2 id="done-title">送信しました</h2>
+    <p id="done-detail"></p>
+    <button type="button" class="button-quiet" id="again">別のメッセージを書く</button>
+  </section>
+</main>
+<script type="module" src="app.js"></script>
+</body>
+</html>

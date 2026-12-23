@@ -1,0 +1,15 @@
+{
+  "_note": "テストとローカル確認用の架空の名簿。実際の名簿スプレッドシートと同じ列の並び（A,B 名前 / C,D ローマ字 / E 役職 / F 担当国）。",
+  "values": [
+    ["", "", "アルファベット", "", "", ""],
+    ["山田太郎", "", "Taro Yamada", "", "", "日本"],
+    ["佐藤花子", "", "Hanako Sato", "", "", "フランス"],
+    ["鈴木　一郎", "高橋二葉", "Ichiro Suzuki", "Futaba Takahashi", "", "UK"],
+    ["田中三奈", "伊藤四季", "Mina Tanaka", "Shiki Ito", "", "インドネシア"],
+    ["渡辺五月", "", "Satsuki Watanabe", "", "", "ケニア"],
+    ["", "", "", "", "役職", ""],
+    ["中村六花", "", "Rikka Nakamura", "", "Director", ""],
+    ["小林七海", "", "Nanami Kobayashi", "", "Chair", ""],
+    ["加藤八雲", "", "Yakumo Kato", "", "Secretary ", ""]
+  ]
+}

@@ -1,0 +1,120 @@
+/* FUNDR
+   会議場の灰青色の机に、白いメッセージカードが並んでいる見立て。
+   UI は BIZ UDPGothic、見出しだけ Noto Serif JP。 */
+
+:root {
+  --hall: #dde3ea;
+  --paper: #ffffff;
+  --ink: #14213d;
+  --muted: #526079;
+  --rule: #bcc5d1;
+  --accent: #2343b8;
+  --accent-deep: #172f8a;
+  --written: #1d7044;
+  --alert: #a3322b;
+  --ui: 'BIZ UDPGothic', 'Hiragino Sans', 'Yu Gothic UI', system-ui, sans-serif;
+  --display: 'Noto Serif JP', 'Hiragino Mincho ProN', 'Yu Mincho', serif;
+  --radius: 4px;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--hall);
+  color: var(--ink);
+  font-family: var(--ui);
+  line-height: 1.75;
+}
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+[hidden] { display: none !important; }
+
+.page { width: min(1080px, 100% - 2rem); margin: 0 auto; padding-bottom: 6rem; }
+
+/* ---------- 見出し ---------- */
+.form-head { padding-block: clamp(2rem, 6vw, 4rem) 1.5rem; border-bottom: 3px solid var(--ink); }
+.form-head h1 {
+  margin: 0 0 0.75rem;
+  font-family: var(--display); font-weight: 600;
+  font-size: clamp(2rem, 5vw, 3rem); line-height: 1.25;
+}
+.lead { margin: 0; max-width: 38em; }
+
+.status { padding: 2rem 0; color: var(--muted); }
+.status.is-error { color: var(--alert); font-weight: 700; }
+
+/* ---------- 検索 ---------- */
+.tools {
+  display: flex; flex-wrap: wrap; align-items: end; gap: 1rem 1.5rem;
+  padding-block: 1.25rem; border-bottom: 1px solid var(--rule);
+}
+.search { display: flex; flex-direction: column; gap: 0.3rem; flex: 1 1 18rem; }
+.search span { font-size: 0.8125rem; font-weight: 700; color: var(--muted); }
+.search input {
+  min-height: 2.75rem; padding: 0.5rem 0.75rem;
+  border: 1px solid var(--rule); border-radius: var(--radius);
+  background: var(--paper); color: var(--ink); font: inherit;
+}
+.only-written { display: inline-flex; align-items: center; gap: 0.5rem; min-height: 2.75rem; cursor: pointer; }
+.only-written input { width: 1.15rem; height: 1.15rem; accent-color: var(--ink); }
+
+/* ---------- 宛先カード ---------- */
+.group { padding-top: 2rem; }
+.group h2 { display: flex; align-items: baseline; gap: 0.6rem; margin: 0 0 1rem; font-size: 1.25rem; }
+.group h2 small { font-size: 0.875rem; font-weight: 400; color: var(--muted); font-variant-numeric: tabular-nums; }
+.cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 22rem), 1fr)); gap: 1rem; }
+
+.card {
+  display: flex; flex-direction: column; gap: 0.6rem;
+  background: var(--paper);
+  border: 1px solid var(--rule); border-top: 3px solid var(--ink);
+  border-radius: 0 0 var(--radius) var(--radius);
+  padding: 0.9rem 1rem 1rem;
+}
+.card.is-written { border-top-color: var(--written); }
+.card-label { display: grid; grid-template-columns: 1fr auto; column-gap: 0.75rem; align-items: baseline; cursor: text; }
+.card-group { grid-column: 1 / -1; font-size: 0.8125rem; font-weight: 700; color: var(--muted); }
+.card-name { font-size: 1.125rem; font-weight: 700; }
+.card-romaji { font-size: 0.8125rem; color: var(--muted); text-align: right; }
+.card.is-written .card-label::after {
+  content: '書きました'; grid-column: 1 / -1; justify-self: start;
+  font-size: 0.75rem; color: var(--written); font-weight: 700;
+}
+.card textarea {
+  width: 100%; min-height: 88px; padding: 0.6rem 0.75rem; resize: vertical;
+  border: 1px solid var(--rule); border-radius: var(--radius);
+  background: #f7f9fb; color: var(--ink); font: inherit; line-height: 1.7;
+}
+.card textarea:focus { outline: 2px solid var(--accent); outline-offset: 0; border-color: var(--accent); background: var(--paper); }
+
+.no-match { padding: 2rem 0; color: var(--muted); }
+
+/* ---------- 送信 ---------- */
+.sendbar {
+  position: sticky; bottom: 0; z-index: 2;
+  display: flex; align-items: center; justify-content: space-between; gap: 1rem;
+  margin-top: 2rem; padding: 0.9rem 0;
+  background: var(--hall); border-top: 3px solid var(--ink);
+}
+.written { margin: 0; font-weight: 700; font-variant-numeric: tabular-nums; }
+.button, .button-quiet {
+  display: inline-flex; align-items: center; justify-content: center;
+  min-height: 2.75rem; padding: 0.5rem 1.75rem;
+  border-radius: var(--radius); font: inherit; font-weight: 700; cursor: pointer;
+}
+.button { background: var(--accent); color: #fff; border: 1px solid var(--accent); }
+.button:hover:not(:disabled) { background: var(--accent-deep); }
+.button:disabled { background: #8f9bb3; border-color: #8f9bb3; cursor: default; }
+.button-quiet { background: var(--paper); color: var(--ink); border: 1px solid var(--rule); }
+.button-quiet:hover { border-color: var(--ink); }
+.send-error { margin: 0.5rem 0 0; color: var(--alert); font-weight: 700; }
+
+.done { padding-block: 3rem; }
+.done:focus { outline: none; }
+.done h2 { margin: 0 0 0.5rem; font-family: var(--display); font-weight: 600; font-size: 1.75rem; }
+.done p { margin: 0 0 1.5rem; }
+
+@media (max-width: 560px) {
+  .card-label { grid-template-columns: 1fr; }
+  .card-romaji { text-align: left; }
+}
